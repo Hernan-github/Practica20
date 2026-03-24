@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones Aritméticas</title>
+</head>
+<body>
+    <H1>Operaciones Aritméticas</H1>
+
+
+    <script>    
+        let num1 = parseFloat(prompt("Ingrese el primer número:")); // Muestra un mensaje como el de advertencia y espera a que el usuario ingrese un valor. El valor ingresado se convierte a un número de punto flotante utilizando parseFloat() y se asigna a la variable num1.
+        let num2 = parseFloat(prompt("Ingrese el segundo número:"));
+
+        let suma = num1 + num2;
+        let resta = num1 - num2;
+        let multiplicacion = num1 * num2;
+        let division = num1 / num2;
+        let potencia = Math.pow(num1, num2);
+
+        document.write("<h3>Resultados:</h3>");
+        document.write("<p>Suma: " + suma + "</p>");
+        document.write("<p>Resta: " + resta + "</p>");
+        document.write("<p>Multiplicación: " + multiplicacion + "</p>");
+        document.write("<p>División: " + division + "</p>");
+        document.write("<p>Potenciación: " + potencia + "</p>");
+    </script>
+</body>
+</html>
